@@ -17,6 +17,10 @@ and observed cost separately. A conditional pass rate is the fraction of clean
 executions that passed verification; it is not a replacement for the overall
 pass rate.
 
+Use the [research note template](docs/templates/research-note-template.md) when
+recording a Harbor comparison or adapter study. It keeps benchmark status,
+execution status, assurance evidence, and claim limits separate.
+
 ## How this fits the public evaluation path
 
 This repository is the bounded benchmark execution layer in the public
